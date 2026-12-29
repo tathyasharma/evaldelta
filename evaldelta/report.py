@@ -27,7 +27,7 @@ def summary(c: Comparison) -> str:
     margin = f"{100 * c.margin:g} points"
     return {
         "PASS": f"Any loss on the gated metrics is smaller than {margin}.",
-        "FAIL": "At least one gated metric really dropped. This is unlikely to be noise.",
+        "FAIL": "At least one gated metric dropped by more than chance explains.",
         "INCONCLUSIVE": f"The test set is too small to rule out a loss of {margin} or more.",
     }[c.verdict]
 
@@ -75,9 +75,9 @@ def forest_plot(c: Comparison) -> str:
     parts = [f'<rect class="margin" x="{x(-c.margin):.1f}" y="0" '
              f'width="{x(0) - x(-c.margin):.1f}" height="{bottom}"/>']
     for t in ticks:
-        kind = "zero" if t == 0 else "grid"
+        kind, label = ("grid", f"{100 * t:+.0f}") if t else ("zero", "0")
         parts.append(f'<line class="{kind}" x1="{x(t):.1f}" x2="{x(t):.1f}" y1="0" y2="{bottom}"/>'
-                     f'<text class="tick" x="{x(t):.1f}" y="{bottom + 16}">{100 * t:+.0f}</text>')
+                     f'<text class="tick" x="{x(t):.1f}" y="{bottom + 16}">{label}</text>')
     for i, f in enumerate(c.findings):
         r, y = f.result, row_height * i + row_height / 2
         tip = f"{LABELS[f.metric]}: {points(r.diff)} points, {points(r.low)} to {points(r.high)}"
@@ -106,7 +106,8 @@ h1{font-size:24px;margin:0}h2{font-size:17px;margin:36px 0 8px}p{margin:6px 0;co
 .verdict{border-left:6px solid;padding:4px 16px}.verdict b{font-size:20px}
 .verdict.PASS{border-color:var(--good)}.verdict.FAIL{border-color:var(--bad)}
 .verdict.INCONCLUSIVE{border-color:var(--warn)}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+.scroll{overflow-x:auto}.cases td:nth-child(2){min-width:180px}
+table{border-collapse:collapse;width:100%;font-size:13px}
 th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--line);
 vertical-align:top;font-variant-numeric:tabular-nums}th{color:var(--soft);font-weight:500}
 svg{width:100%;min-width:560px;font:13px system-ui,sans-serif}svg text{fill:var(--ink)}
@@ -118,10 +119,10 @@ svg{width:100%;min-width:560px;font:13px system-ui,sans-serif}svg text{fill:var(
 """
 
 
-def table(head: list[str], body: list[list[str]]) -> str:
+def table(head: list[str], body: list[list[str]], kind: str = "num") -> str:
     cells = "".join(f"<th>{escape(h)}</th>" for h in head)
     lines = "".join("<tr>" + "".join(f"<td>{escape(v)}</td>" for v in r) + "</tr>" for r in body)
-    return f'<div class="scroll"><table><tr>{cells}</tr>{lines}</table></div>'
+    return f'<div class="scroll"><table class="{kind}"><tr>{cells}</tr>{lines}</table></div>'
 
 
 def html(c: Comparison, questions: dict[str, dict], max_changed: int = 40) -> str:
@@ -158,7 +159,7 @@ def html(c: Comparison, questions: dict[str, dict], max_changed: int = 40) -> st
         expected = " / ".join(q["answers"]) or "(should decline)"
         body.append(["worse" if r["worse"] else "better", q["question"],
                      expected if has_answers else q["gold_doc"], *shown])
-    sections.append(table(["", "Question", "Expected", base, cand], body))
+    sections.append(table(["", "Question", "Expected", base, cand], body, kind="cases"))
     return ('<!doctype html><html lang="en"><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width">'
             f"<title>{escape(cand)} vs {escape(base)}</title><style>{CSS}</style>"
