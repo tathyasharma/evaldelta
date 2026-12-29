@@ -49,6 +49,16 @@ def test_runs_on_different_test_sets_are_refused():
         compare_runs(make_run([1, 0]), make_run([1, 0], version="v2"))
 
 
+def test_the_gated_metrics_can_be_chosen():
+    base, cand = make_run([1] * 500), make_run([1] * 500)
+    for i, row in enumerate(base["results"]):
+        row["scores"]["declined_right"] = float(i % 2)
+    for row in cand["results"]:
+        row["scores"]["declined_right"] = 0.0
+    assert compare_runs(base, cand).verdict == "PASS"
+    assert compare_runs(base, cand, gate=("declined_right",)).verdict == "FAIL"
+
+
 def test_changed_cases_list_regressions_first():
     changed = compare_runs(make_run([0, 1, 1]), make_run([1, 0, 1])).changed
     assert [(r["id"], r["worse"]) for r in changed] == [("1", True), ("0", False)]

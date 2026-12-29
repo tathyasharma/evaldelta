@@ -47,7 +47,7 @@ def decide(result: PairedResult, margin: float) -> str:
 
 
 def compare_runs(baseline: dict, candidate: dict, margin: float = 0.05,
-                 confidence: float = 0.95) -> Comparison:
+                 confidence: float = 0.95, gate: tuple[str, ...] = GATED) -> Comparison:
     for key in ("testset", "corpus_version"):
         if baseline[key] != candidate[key]:
             raise ValueError(f"runs are not comparable: {key} differs")
@@ -58,7 +58,7 @@ def compare_runs(baseline: dict, candidate: dict, margin: float = 0.05,
         return [base[i] for i in ids], [cand[i] for i in ids]
 
     # Several gated metrics give several chances of a false alarm (Bonferroni).
-    gated = [m for m in GATED if shared(m)[0]]
+    gated = [m for m in gate if shared(m)[0]]
     if not gated:
         raise ValueError("the runs share no gated metric")
     per_metric = 1 - (1 - confidence) / len(gated)
@@ -74,13 +74,14 @@ def compare_runs(baseline: dict, candidate: dict, margin: float = 0.05,
             disagreement = max(result.wins + result.losses, 1) / result.n
             needed = cases_needed(margin, max(disagreement, margin), alpha=1 - per_metric)
         findings.append(Finding(name, result, verdict, needed))
-    for name in DETAIL:
+    for name in GATED + DETAIL:
         scores = shared(name)
-        if scores[0]:
+        if scores[0] and name not in gated:
             findings.append(Finding(name, compare_paired(*scores, confidence=confidence), "INFO"))
 
+    headline = "correct" if shared("correct")[0] else gated[0]
     return Comparison(baseline, candidate, margin, confidence, findings,
-                      changed_cases(baseline, candidate, gated[-1]))
+                      changed_cases(baseline, candidate, headline))
 
 
 def changed_cases(baseline: dict, candidate: dict, name: str) -> list[dict]:

@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from .compare import compare_runs
+from .compare import DETAIL, GATED, compare_runs
 from .judge import agreement, ask_judge, lexical_labels
 from .report import html, markdown
 from .runner import load_config, load_run, run, save_run
@@ -24,7 +24,8 @@ def cmd_run(args) -> int:
 
 def cmd_compare(args) -> int:
     baseline = load_run(args.baseline)
-    comparison = compare_runs(baseline, load_run(args.candidate), args.margin, args.confidence)
+    comparison = compare_runs(baseline, load_run(args.candidate), args.margin, args.confidence,
+                              tuple(args.gate))
     print(markdown(comparison))
     if args.html:
         questions = {r["id"]: r for r in read_jsonl(baseline["config"]["testset"])}
@@ -82,6 +83,8 @@ def main(argv=None) -> int:
     p.add_argument("candidate")
     p.add_argument("--margin", type=float, default=0.05, help="largest acceptable loss")
     p.add_argument("--confidence", type=float, default=0.95)
+    p.add_argument("--gate", nargs="+", default=GATED, choices=GATED + DETAIL, metavar="METRIC",
+                   help=f"metrics that decide the verdict (default: {' '.join(GATED)})")
     p.add_argument("--html", help="also write an HTML report here")
     p.add_argument("--allow-inconclusive", action="store_true",
                    help="exit 0 when the test set is too small to decide")
