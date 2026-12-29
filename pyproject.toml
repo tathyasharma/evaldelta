@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evaldelta"
+version = "0.1.0"
+description = "Tells you whether a change to a RAG system is a real regression or just noise"
+authors = [{ name = "Tathya Sharma" }]
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dense = ["onnxruntime>=1.20", "tokenizers>=1.0"]
+local = ["llama-cpp-python>=0.3"]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+evaldelta = "evaldelta.cli:main"
+
+[tool.setuptools]
+packages = ["evaldelta"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
