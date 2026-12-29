@@ -1,0 +1,17 @@
+# Template for any OpenAI-compatible server. Not used in the README results.
+corpus = "data/corpus.jsonl"
+testset = "data/qa_300.jsonl"
+
+[retrieval]
+kind = "bm25"
+drop_stopwords = true
+k = 3
+
+[generation]
+max_tokens = 32
+system = """Answer the question using only the passages. Reply with the shortest exact answer, no full sentence. If the passages do not contain the answer, reply NOT FOUND."""
+
+[generation.model]
+name = "your-model-name"
+base_url = "http://localhost:8000/v1"
+key_env = "LLM_API_KEY"

@@ -1,0 +1,16 @@
+# Cost cut: only the top passage goes into the prompt.
+corpus = "data/corpus.jsonl"
+testset = "data/qa_300.jsonl"
+
+[retrieval]
+kind = "bm25"
+drop_stopwords = true
+k = 1
+
+[generation]
+max_tokens = 32
+system = """Answer the question using only the passages. Reply with the shortest exact answer, no full sentence. If the passages do not contain the answer, reply NOT FOUND."""
+
+[generation.model]
+name = "qwen2.5-0.5b"
+path = "models/qwen2.5-0.5b.gguf"

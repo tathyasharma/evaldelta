@@ -1,0 +1,16 @@
+# Model swap: SmolLM2 360M instead of Qwen2.5 0.5B.
+corpus = "data/corpus.jsonl"
+testset = "data/qa_300.jsonl"
+
+[retrieval]
+kind = "bm25"
+drop_stopwords = true
+k = 3
+
+[generation]
+max_tokens = 32
+system = """Answer the question using only the passages. Reply with the shortest exact answer, no full sentence. If the passages do not contain the answer, reply NOT FOUND."""
+
+[generation.model]
+name = "smollm2-360m"
+path = "models/smollm2-360m.gguf"

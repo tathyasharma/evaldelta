@@ -1,0 +1,7 @@
+# Retrieval only: 2,000 answerable questions, no language model involved.
+corpus = "data/corpus.jsonl"
+testset = "data/retrieval_2000.jsonl"
+
+[retrieval]
+kind = "hybrid"
+k = 3
