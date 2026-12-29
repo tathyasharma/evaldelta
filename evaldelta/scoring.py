@@ -33,7 +33,7 @@ def token_f1(answer: str, golds) -> float:
 
 
 def abstained(answer: str) -> bool:
-    return not answer.strip() or " ".join(normalize(ABSTAIN)) in " ".join(normalize(answer))
+    return not answer.strip() or contains_gold(answer, [ABSTAIN])
 
 
 def score_retrieval(retrieved: list[str], gold_doc: str) -> dict[str, float]:

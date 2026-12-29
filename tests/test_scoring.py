@@ -22,6 +22,7 @@ def test_token_f1_uses_the_best_gold_answer():
 
 def test_abstaining_is_right_only_when_there_is_no_answer():
     assert abstained("NOT FOUND.") and abstained("") and not abstained("Paris")
+    assert not abstained("It was not founded in 1763")
     assert score_answer("not found", [])["correct"] == 1
     assert score_answer("Paris", [])["correct"] == 0
     assert score_answer("not found", ["Paris"])["correct"] == 0
