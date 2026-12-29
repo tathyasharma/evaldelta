@@ -1,9 +1,9 @@
-# Model swap: Llama 3.2 1B (Q4_0) instead of Qwen2.5 0.5B.
+# Retrieval upgrade: BM25 and MiniLM fused by reciprocal rank.
 corpus = "data/corpus.jsonl"
 testset = "data/qa_300.jsonl"
 
 [retrieval]
-kind = "bm25"
+kind = "hybrid"
 drop_stopwords = true
 k = 3
 
@@ -12,5 +12,5 @@ max_tokens = 32
 system = """Answer the question using only the passages. Reply with the shortest exact answer, no full sentence. If the passages do not contain the answer, reply NOT FOUND."""
 
 [generation.model]
-name = "llama3.2-1b"
-path = "models/llama3.2-1b.gguf"
+name = "qwen2.5-0.5b"
+path = "models/qwen2.5-0.5b.gguf"

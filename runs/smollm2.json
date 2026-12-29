@@ -1,0 +1,4529 @@
+{
+ "config": {
+  "corpus": "data/corpus.jsonl",
+  "testset": "data/qa_300.jsonl",
+  "retrieval": {
+   "kind": "bm25",
+   "drop_stopwords": true,
+   "k": 3
+  },
+  "generation": {
+   "max_tokens": 32,
+   "system": "Answer the question using only the passages. Reply with the shortest exact answer, no full sentence. If the passages do not contain the answer, reply NOT FOUND.",
+   "model": {
+    "name": "smollm2-360m",
+    "path": "models/smollm2-360m.gguf"
+   }
+  },
+  "name": "smollm2"
+ },
+ "testset": {
+  "name": "qa_300",
+  "version": "8ea67647a4c2",
+  "cases": 300
+ },
+ "corpus_version": "1d54e97e69ce",
+ "seconds": 359.7,
+ "results": [
+  {
+   "id": "57287fec4b864d1900164a3e",
+   "retrieved": [
+    "Victoria_(Australia)#4",
+    "Yuan_dynasty#32",
+    "Yuan_dynasty#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2222222222222222
+   },
+   "answer": "The Yuan's unofficial state religion was Buddhism."
+  },
+  {
+   "id": "5737a9afc3c5551400e51f64",
+   "retrieved": [
+    "Force#42",
+    "Force#40",
+    "Steam_engine#23"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.3333333333333333
+   },
+   "answer": "The law of thermodynamics associated with closed system heat exchange is the First law of thermodynamics."
+  },
+  {
+   "id": "5a1c8092b4fb5d001871462d",
+   "retrieved": [
+    "Fresno,_California#25",
+    "Jacksonville,_Florida#5",
+    "French_and_Indian_War#18"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The French constructed Kings Road in 1763."
+  },
+  {
+   "id": "57269f3ef1498d1400e8e534",
+   "retrieved": [
+    "European_Union_law#17",
+    "European_Union_law#1",
+    "European_Union_law#10"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.125
+   },
+   "answer": "The courts of the European Union have a duty to interpret domestic law as far as possible."
+  },
+  {
+   "id": "5726c002708984140094d073",
+   "retrieved": [
+    "European_Union_law#36",
+    "European_Union_law#38",
+    "European_Union_law#39"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5454545454545454
+   },
+   "answer": "The Treaty on the Functioning of the European Union (TFEU) protects the freedom of establishment and the freedom to provide services."
+  },
+  {
+   "id": "5ad050c877cf76001a686fc2",
+   "retrieved": [
+    "Southern_California#36",
+    "Southern_California#35",
+    "Southern_California#27"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "There were two Major League Soccer teams in Los Angeles from 2005-2014."
+  },
+  {
+   "id": "5ad2a71ad7d075001a429e02",
+   "retrieved": [
+    "Rhine#22",
+    "Rhine#19",
+    "Rhine#23"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Rhine-Meuse Delta has been impacted for centuries, with human activities such as the construction of the Delta Works and the Rhine's contribution to the delta's"
+  },
+  {
+   "id": "572a142e3f37b319004786ba",
+   "retrieved": [
+    "Immune_system#48",
+    "Immune_system#30",
+    "Immune_system#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.08
+   },
+   "answer": "The speed of the killing response of the human immune system is a product of the complement cascade, which is a series of proteolytic reactions that amplify the initial signal"
+  },
+  {
+   "id": "5728804b4b864d1900164a49",
+   "retrieved": [
+    "Yuan_dynasty#31",
+    "Yuan_dynasty#22",
+    "Yuan_dynasty#38"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Yuan dynasty advanced the math of geometry and trigonometry."
+  },
+  {
+   "id": "5737a4511c456719005744e1",
+   "retrieved": [
+    "Force#38",
+    "Force#11",
+    "Force#24"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.08695652173913043
+   },
+   "answer": "To calculate the instantaneous angular acceleration of a rigid body, you would use the formula:\n\nα = (d(L)/dt) / (d("
+  },
+  {
+   "id": "5ad4cf8e5b96ef001a10a14a",
+   "retrieved": [
+    "Immune_system#14",
+    "Immune_system#26",
+    "Immune_system#28"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Normal body cells are attacked by NK cells because they express intact self MHC antigens."
+  },
+  {
+   "id": "5705e26d75f01819005e76d7",
+   "retrieved": [
+    "Southern_California#0",
+    "Southern_California#5",
+    "Southern_California#32"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.42105263157894735
+   },
+   "answer": "The ties that best described what the \"eight counties\" are based on are demographics and economic ties."
+  },
+  {
+   "id": "5729fc3d1d0469140077969e",
+   "retrieved": [
+    "Immune_system#26",
+    "Immune_system#40",
+    "Immune_system#14"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.47058823529411764
+   },
+   "answer": "Lots of tumor cells have fewer MHC class I molecules on their surface."
+  },
+  {
+   "id": "5725be0f271a42140099d11b",
+   "retrieved": [
+    "Amazon_rainforest#1",
+    "Amazon_rainforest#3",
+    "Rhine#28"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Yes"
+  },
+  {
+   "id": "5ad245f9d7d075001a428ac2",
+   "retrieved": [
+    "Oxygen#21",
+    "Oxygen#12",
+    "Oxygen#28"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Paired oxygen is produced in nature during photosynthesis."
+  },
+  {
+   "id": "5a592e733e1742001a15cff8",
+   "retrieved": [
+    "Geology#23",
+    "Amazon_rainforest#18",
+    "Huguenot#7"
+   ],
+   "scores": {
+    "correct": 1.0,
+    "declined_right": 1.0
+   },
+   "answer": "NOT FOUND"
+  },
+  {
+   "id": "5726249538643c19005ad080",
+   "retrieved": [
+    "Packet_switching#3",
+    "Steam_engine#37",
+    "Force#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Aristotle"
+  },
+  {
+   "id": "572facb0a23a5019007fc867",
+   "retrieved": [
+    "University_of_Chicago#7",
+    "Scottish_Parliament#1",
+    "Intergovernmental_Panel_on_Climate_Change#17"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.36363636363636365
+   },
+   "answer": "The Kllbrandon Report in 1973 recommended establishing a directly elected Scottish Assembly to legislate for the majority of domestic Scottish affairs."
+  },
+  {
+   "id": "5acf8b1177cf76001a68518f",
+   "retrieved": [
+    "University_of_Chicago#9",
+    "University_of_Chicago#10",
+    "Warsaw#35"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Main Gothics designed by Henry Ives Cobb, Shepley, Rutan, Holabird & Roche, and other architectural firms in"
+  },
+  {
+   "id": "572a07fc6aef0514001551dc",
+   "retrieved": [
+    "Immune_system#37",
+    "Immune_system#47",
+    "Immune_system#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.09523809523809523
+   },
+   "answer": "The molecules of the adaptive immune system that only exist in jawed vertebrates are Variable lymphocyte receptors (VLRs)."
+  },
+  {
+   "id": "56e1bc3ae3433e1400423105",
+   "retrieved": [
+    "Computational_complexity_theory#2",
+    "Computational_complexity_theory#0",
+    "Computational_complexity_theory#21"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.3333333333333333,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Computational complexity theory"
+  },
+  {
+   "id": "5709686c200fba1400367f7a",
+   "retrieved": [
+    "Sky_(United_Kingdom)#12",
+    "Sky_(United_Kingdom)#19",
+    "Sky_(United_Kingdom)#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "17,000"
+  },
+  {
+   "id": "5a5915043e1742001a15cf6c",
+   "retrieved": [
+    "Geology#13",
+    "Geology#11",
+    "Fresno,_California#25"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Grand Canyon is not an example of a layered basaltic lava flows."
+  },
+  {
+   "id": "57264cc6dd62a815002e80e8",
+   "retrieved": [
+    "Black_Death#11",
+    "Black_Death#1",
+    "Black_Death#16"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5
+   },
+   "answer": "The pneumonic plague"
+  },
+  {
+   "id": "56e1febfe3433e1400423239",
+   "retrieved": [
+    "Computational_complexity_theory#42",
+    "Computational_complexity_theory#36",
+    "Computational_complexity_theory#31"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.21052631578947367
+   },
+   "answer": "The algorithm can solve an NP-complete knapsack problem in 2O(√(n log(n))) time."
+  },
+  {
+   "id": "572a0a686aef0514001551ec",
+   "retrieved": [
+    "Immune_system#39",
+    "Huguenot#23",
+    "Immune_system#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.46153846153846156
+   },
+   "answer": "The two main theories of immunity at the end of the 19th century were the cellular theory of immunity and the humoral theory of immunity."
+  },
+  {
+   "id": "5a6cbba74eec6b001a80a656",
+   "retrieved": [
+    "Islamism#4",
+    "Pharmacy#5",
+    "Islamism#9"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The scientists who avoided the creation of pharmacology in modern Islam were the Muslims who lived in the 10th century."
+  },
+  {
+   "id": "5acff55577cf76001a68661e",
+   "retrieved": [
+    "Computational_complexity_theory#11",
+    "Warsaw#12",
+    "Computational_complexity_theory#21"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The amount of land a country controls is its worst case complexity."
+  },
+  {
+   "id": "572867543acd2414000df9a4",
+   "retrieved": [
+    "University_of_Chicago#25",
+    "Southern_California#37",
+    "Private_school#5"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "There are 10 sororities that belong to the National Panhellenic Conference."
+  },
+  {
+   "id": "57114e8d50c2381900b54a5d",
+   "retrieved": [
+    "Steam_engine#18",
+    "1973_oil_crisis#13",
+    "Ctenophora#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "565 °C"
+  },
+  {
+   "id": "57294279af94a219006aa209",
+   "retrieved": [
+    "Intergovernmental_Panel_on_Climate_Change#17",
+    "Steam_engine#18",
+    "Intergovernmental_Panel_on_Climate_Change#20"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The current warming compared to the maximum rate of warming proposed in the last IPCC report in 2001."
+  },
+  {
+   "id": "572fc8a904bcaa1900d76d20",
+   "retrieved": [
+    "Scottish_Parliament#25",
+    "Scottish_Parliament#21",
+    "Packet_switching#15"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.47058823529411764
+   },
+   "answer": "Private bills typically have the topic of legislation related to large-scale development projects."
+  },
+  {
+   "id": "5725d662ec44d21400f3d68b",
+   "retrieved": [
+    "Fresno,_California#5",
+    "Southern_California#29",
+    "Normans#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5
+   },
+   "answer": "Woodward Park"
+  },
+  {
+   "id": "5ad2690ed7d075001a4292b2",
+   "retrieved": [
+    "Economic_inequality#42",
+    "Intergovernmental_Panel_on_Climate_Change#19",
+    "French_and_Indian_War#25"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The incapabilities approach aims to address income inequality and poverty as form of \"capability deprivation.\""
+  },
+  {
+   "id": "572fc49d04bcaa1900d76ccc",
+   "retrieved": [
+    "Scottish_Parliament#15",
+    "University_of_Chicago#14",
+    "Packet_switching#16"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The sounding of the division bell is heralded by the Presiding Officer."
+  },
+  {
+   "id": "57308ddc396df919000961a7",
+   "retrieved": [
+    "Victoria_(Australia)#6",
+    "Imperialism#32",
+    "French_and_Indian_War#4"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Great Britain colonized Australia in 1788."
+  },
+  {
+   "id": "573314e3d058e614000b56f2",
+   "retrieved": [
+    "Warsaw#3",
+    "Warsaw#11",
+    "Warsaw#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.47058823529411764
+   },
+   "answer": "Warsaw's Old Town was listed as a UNESCO World Heritage Site in 1980."
+  },
+  {
+   "id": "5729de24af94a219006aa68b",
+   "retrieved": [
+    "Economic_inequality#6",
+    "Computational_complexity_theory#31",
+    "Scottish_Parliament#23"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.375
+   },
+   "answer": "survival needs such as income for food and shelter motivates necessity-based entrepreneurship"
+  },
+  {
+   "id": "572f6ec7a23a5019007fc623",
+   "retrieved": [
+    "Rhine#14",
+    "Geology#0",
+    "Rhine#38"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2222222222222222
+   },
+   "answer": "The famous rock near Sanke Goarshausen is the Lorelei Rock."
+  },
+  {
+   "id": "57267640f1498d1400e8e074",
+   "retrieved": [
+    "Geology#13",
+    "Normans#29",
+    "Steam_engine#22"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.4
+   },
+   "answer": "Hawaiian Islands are made up almost entirely of basaltic lava flows."
+  },
+  {
+   "id": "5a6395e668151a001a9223a4",
+   "retrieved": [
+    "Victoria_(Australia)#9",
+    "Victoria_(Australia)#13",
+    "Jacksonville,_Florida#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The heatwave in which Wimmera recorded its highest temperature was in 1965."
+  },
+  {
+   "id": "5a551328134fea001a0e18d6",
+   "retrieved": [
+    "Packet_switching#12",
+    "Yuan_dynasty#39",
+    "Yuan_dynasty#20"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Yuan dynasty lost money from the beginning."
+  },
+  {
+   "id": "5ad3a839604f3c001a3feaf4",
+   "retrieved": [
+    "French_and_Indian_War#13",
+    "French_and_Indian_War#17",
+    "Steam_engine#30"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Celeron handled meeting with New Briton by threatening him with severe consequences if he continued to trade with the British."
+  },
+  {
+   "id": "572fe41e04bcaa1900d76e4f",
+   "retrieved": [
+    "Rhine#3",
+    "Rhine#39",
+    "Rhine#8"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "The Rhine forms the border between Austria and Liechtenstein."
+  },
+  {
+   "id": "56de3cd0cffd8e1900b4b6be",
+   "retrieved": [
+    "Normans#20",
+    "Oxygen#8",
+    "Civil_disobedience#17"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.6666666666666666
+   },
+   "answer": "Alexander I married Sybilla of Normandy"
+  },
+  {
+   "id": "5acfe89777cf76001a686410",
+   "retrieved": [
+    "Islamism#8",
+    "Islamism#2",
+    "Islamism#15"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Muslim Brotherhood has not facilitated inexpensive mass marriage ceremonies because of the lack of legal support and the requirement for a dowry."
+  },
+  {
+   "id": "5ad261cfd7d075001a429065",
+   "retrieved": [
+    "Economic_inequality#27",
+    "Civil_disobedience#10",
+    "Immune_system#35"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "diet"
+  },
+  {
+   "id": "5ad261a4d7d075001a42904a",
+   "retrieved": [
+    "Force#4",
+    "Force#5",
+    "Force#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Newton's First Law of Motion made rest physically indistinguishable from zero constant velocity."
+  },
+  {
+   "id": "57273a465951b619008f8702",
+   "retrieved": [
+    "Construction#0",
+    "Construction#13",
+    "Construction#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5
+   },
+   "answer": "1. Planning\n2. Design\n3. Financing"
+  },
+  {
+   "id": "5a6690d6f038b7001ab0bff1",
+   "retrieved": [
+    "Packet_switching#14",
+    "Packet_switching#10",
+    "Jacksonville,_Florida#12"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Louis Pouzin"
+  },
+  {
+   "id": "5729506d6aef051400154cae",
+   "retrieved": [
+    "Intergovernmental_Panel_on_Climate_Change#21",
+    "Intergovernmental_Panel_on_Climate_Change#20",
+    "Oxygen#14"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5333333333333333
+   },
+   "answer": "The ozone mitigation reduced conflicts between regional burden sharing and emission reduction."
+  },
+  {
+   "id": "5728ec6a4b864d19001650ae",
+   "retrieved": [
+    "Civil_disobedience#18",
+    "Civil_disobedience#21",
+    "Immune_system#41"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Type I hypersensitivity"
+  },
+  {
+   "id": "572985011d04691400779505",
+   "retrieved": [
+    "Prime_number#14",
+    "Prime_number#2",
+    "Prime_number#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.3157894736842105
+   },
+   "answer": "The formula that frequently generates the number 2 and all other primes precisely once is Wilson's theorem."
+  },
+  {
+   "id": "5a8397d0e60761001a2eb7fb",
+   "retrieved": [
+    "Ctenophora#25",
+    "Ctenophora#3",
+    "Computational_complexity_theory#1"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "In marine food chains, salmon were regarded as a \"dead end\" in the food chain because they were low in organic matter to salt and water, making them"
+  },
+  {
+   "id": "5727ef664b864d1900164061",
+   "retrieved": [
+    "Economic_inequality#7",
+    "Economic_inequality#24",
+    "Economic_inequality#16"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.36363636363636365
+   },
+   "answer": "The tax rate has a direct relationship with income inequality."
+  },
+  {
+   "id": "5ad40d89604f3c001a4000d3",
+   "retrieved": [
+    "Yuan_dynasty#46",
+    "Yuan_dynasty#27",
+    "Intergovernmental_Panel_on_Climate_Change#4"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Central non-Secretariat was based in Khanbaliq (modern Beijing)."
+  },
+  {
+   "id": "57286951ff5b5019007da20f",
+   "retrieved": [
+    "University_of_Chicago#27",
+    "Packet_switching#11",
+    "Harvard_University#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Oracle Corporation founder and the third richest man in America, Satya Nadella"
+  },
+  {
+   "id": "572665ff708984140094c4c3",
+   "retrieved": [
+    "Geology#5",
+    "Geology#6",
+    "Geology#10"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.43478260869565216
+   },
+   "answer": "The principle of cross-cutting relationships relates to the formation of faults and the age of the sequences through which they cut."
+  },
+  {
+   "id": "5a665338846392001a1e1acb",
+   "retrieved": [
+    "Civil_disobedience#7",
+    "Civil_disobedience#9",
+    "Civil_disobedience#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Civil disobedience is justified against governmental entities, such as banks, when it reflects a larger challenge to the legal system that permits those decisions to be taken."
+  },
+  {
+   "id": "57096f37200fba1400367fe8",
+   "retrieved": [
+    "Sky_(United_Kingdom)#16",
+    "Sky_(United_Kingdom)#5",
+    "Sky_(United_Kingdom)#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.7058823529411765
+   },
+   "answer": "Yes, BSkyB does not carry any control over a channel's content."
+  },
+  {
+   "id": "570d4c3bfed7b91900d45e31",
+   "retrieved": [
+    "Victoria_(Australia)#21",
+    "Civil_disobedience#19",
+    "Civil_disobedience#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "The answer to the question is Ballarat in 1854."
+  },
+  {
+   "id": "5728d7c54b864d1900164f4f",
+   "retrieved": [
+    "Civil_disobedience#4",
+    "Civil_disobedience#7",
+    "Civil_disobedience#19"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "nonviolent civil disobedience"
+  },
+  {
+   "id": "573028fa04bcaa1900d77289",
+   "retrieved": [
+    "Islamism#30",
+    "Islamism#19",
+    "Fresno,_California#5"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.1111111111111111
+   },
+   "answer": "The civil war left the state of Afghanistan's economy in a very poor state."
+  },
+  {
+   "id": "5ad24840d7d075001a428b5c",
+   "retrieved": [
+    "Economic_inequality#5",
+    "Economic_inequality#13",
+    "Economic_inequality#30"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The key to getting the skills needed for low demand jobs is education."
+  },
+  {
+   "id": "5a67dedd8476ee001a58a750",
+   "retrieved": [
+    "Private_school#23",
+    "Private_school#14",
+    "Private_school#20"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Private schools in Sweden are funded through tuition fees and donations and grants from religious organizations or private individuals."
+  },
+  {
+   "id": "5733cff84776f419006612b6",
+   "retrieved": [
+    "French_and_Indian_War#0",
+    "French_and_Indian_War#1",
+    "French_and_Indian_War#11"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2857142857142857
+   },
+   "answer": "The French and Indian War started in 1754."
+  },
+  {
+   "id": "5705edcd52bb8914006896ce",
+   "retrieved": [
+    "Southern_California#9",
+    "Southern_California#10",
+    "Southern_California#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.15384615384615385
+   },
+   "answer": "Point Conception is an example of a landmark among the northern boundary of southern California."
+  },
+  {
+   "id": "5a55319c134fea001a0e19bd",
+   "retrieved": [
+    "Packet_switching#22",
+    "Construction#4",
+    "Warsaw#23"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "OC-12c was considered a substantial engineering feat because it connected more than 100 universities and research and engineering institutions via 12 national points"
+  },
+  {
+   "id": "572a019f3f37b31900478644",
+   "retrieved": [
+    "Immune_system#31",
+    "Immune_system#9",
+    "Immune_system#43"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "Type III secretion system"
+  },
+  {
+   "id": "5a58feb63e1742001a15cf30",
+   "retrieved": [
+    "Geology#7",
+    "Immune_system#32",
+    "Ctenophora#5"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The theory of evolution is complex because it involves the principles of faunal succession, the principles of succession, and the principles of immunity."
+  },
+  {
+   "id": "572ffe6fb2c2fd14005686ef",
+   "retrieved": [
+    "Islamism#2",
+    "Islamism#15",
+    "Islamism#29"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Muslim Brotherhood is a fundamentalist movement."
+  },
+  {
+   "id": "5ad25e17d7d075001a428f14",
+   "retrieved": [
+    "Imperialism#9",
+    "Rhine#36",
+    "Rhine#25"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Danube empties into the Black Sea."
+  },
+  {
+   "id": "572fcd86947a6a140053ccdd",
+   "retrieved": [
+    "Scottish_Parliament#25",
+    "Scottish_Parliament#21",
+    "Scottish_Parliament#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Presiding Officer may also submit private bills to Parliament."
+  },
+  {
+   "id": "57299021af94a219006aa50f",
+   "retrieved": [
+    "Prime_number#18",
+    "Prime_number#3",
+    "Prime_number#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.4
+   },
+   "answer": "Goldbach's conjecture"
+  },
+  {
+   "id": "5726f635dd62a815002e9656",
+   "retrieved": [
+    "Pharmacy#21",
+    "Pharmacy#20",
+    "Pharmacy#15"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5384615384615384
+   },
+   "answer": "Some physicians permitted to prescribe and give out medications within their practices are in rural areas in the United Kingdom."
+  },
+  {
+   "id": "57286ec63acd2414000df9d4",
+   "retrieved": [
+    "University_of_Chicago#31",
+    "Oxygen#25",
+    "Packet_switching#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Donald Davies"
+  },
+  {
+   "id": "5725b76389a1e219009abd4c",
+   "retrieved": [
+    "1973_oil_crisis#2",
+    "Economic_inequality#12",
+    "1973_oil_crisis#6"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.18181818181818182
+   },
+   "answer": "The industrialized nations' currencies depreciated due to the US pulling out of the Bretton Woods Accord and the UK following suit."
+  },
+  {
+   "id": "5706139252bb891400689865",
+   "retrieved": [
+    "Southern_California#24",
+    "Southern_California#14",
+    "Harvard_University#16"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The region is famous for tourism and Hollywood."
+  },
+  {
+   "id": "5a3e2dc0378766001a0024c6",
+   "retrieved": [
+    "Intergovernmental_Panel_on_Climate_Change#2",
+    "Civil_disobedience#7",
+    "Intergovernmental_Panel_on_Climate_Change#4"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The sessions with a majority attendance from non-governmental organizations were the Plenary sessions of the IPCC and IPCC Working groups."
+  },
+  {
+   "id": "572684365951b619008f7541",
+   "retrieved": [
+    "Ctenophora#22",
+    "Ctenophora#1",
+    "Civil_disobedience#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5
+   },
+   "answer": "Juveniles of ctenophores develop into adults by a more radical metamorphosis, after dropping to the sea-floor."
+  },
+  {
+   "id": "5ad22a96d7d075001a4285dc",
+   "retrieved": [
+    "Oxygen#2",
+    "Immune_system#39",
+    "Immune_system#2"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Robert Mayow proved his theories in the late 17th century."
+  },
+  {
+   "id": "572a0b101d046914007796ea",
+   "retrieved": [
+    "Amazon_rainforest#19",
+    "Amazon_rainforest#18",
+    "Amazon_rainforest#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Amazon rainforest organization predicted that the Amazon forest could survive only three years of drought."
+  },
+  {
+   "id": "57300911947a6a140053cfb6",
+   "retrieved": [
+    "Rhine#38",
+    "Rhine#35",
+    "Rhine#36"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.36363636363636365
+   },
+   "answer": "The Germanic tribes crossed the Rhine to migrate in the 5th century."
+  },
+  {
+   "id": "57300a25a23a5019007fcc97",
+   "retrieved": [
+    "Rhine#40",
+    "Rhine#25",
+    "Rhine#36"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.10526315789473684
+   },
+   "answer": "The name of the time when the Upper Rhine form a border between France and Germany is the \"Upper Rhine Crisis\""
+  },
+  {
+   "id": "5a6ce8ea4eec6b001a80a6b8",
+   "retrieved": [
+    "Pharmacy#16",
+    "Scottish_Parliament#31",
+    "European_Union_law#5"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The answer is not \"Vicodin\""
+  },
+  {
+   "id": "572a11663f37b31900478693",
+   "retrieved": [
+    "Economic_inequality#10",
+    "Economic_inequality#31",
+    "Economic_inequality#26"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.18181818181818182
+   },
+   "answer": "Galor and Zeria showed new information about inequality in 1993."
+  },
+  {
+   "id": "5ad3bd30604f3c001a3fef12",
+   "retrieved": [
+    "French_and_Indian_War#14",
+    "Immune_system#34",
+    "Scottish_Parliament#0"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The lands weren't reserved for the natives."
+  },
+  {
+   "id": "5727213c708984140094da38",
+   "retrieved": [
+    "Civil_disobedience#2",
+    "Geology#24",
+    "Civil_disobedience#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.18181818181818182
+   },
+   "answer": "The name of Gandhi's doctrine inspired by Shelley was Satyagraha."
+  },
+  {
+   "id": "5a6790dbf038b7001ab0c2d0",
+   "retrieved": [
+    "Private_school#5",
+    "Private_school#15",
+    "Jacksonville,_Florida#14"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "St. Gregory's College is located in Auckland, New Zealand."
+  },
+  {
+   "id": "5711623e50c2381900b54abc",
+   "retrieved": [
+    "Steam_engine#38",
+    "Steam_engine#5",
+    "Packet_switching#6"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The operator needs to break the spring-loaded valve to allow them to tamper with it."
+  },
+  {
+   "id": "57108198b654c5140001f93b",
+   "retrieved": [
+    "Huguenot#25",
+    "Huguenot#12",
+    "Huguenot#20"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Netherlands"
+  },
+  {
+   "id": "5726bcde708984140094cfc1",
+   "retrieved": [
+    "European_Union_law#35",
+    "Rhine#6",
+    "Victoria_(Australia)#10"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.11764705882352941
+   },
+   "answer": "Austria was not allowed to hold places in Austrian schools exclusively for Austrian students."
+  },
+  {
+   "id": "572843304b864d190016484a",
+   "retrieved": [
+    "University_of_Chicago#4",
+    "Fresno,_California#24",
+    "University_of_Chicago#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5384615384615384
+   },
+   "answer": "The university agreed to grant a degree to any graduate of an affiliated school that made a grade of A for all four years."
+  },
+  {
+   "id": "57300a25a23a5019007fcc98",
+   "retrieved": [
+    "Rhine#40",
+    "Rhine#36",
+    "Rhine#19"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2857142857142857
+   },
+   "answer": "The long term goal of French foreign policy along the Rhine was to establish a natural border on the Rhine."
+  },
+  {
+   "id": "573408ef4776f41900661759",
+   "retrieved": [
+    "French_and_Indian_War#42",
+    "Computational_complexity_theory#46",
+    "French_and_Indian_War#8"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.8421052631578947
+   },
+   "answer": "The French had the choice of surrendering either their continental North American possessions east of the Mississippi or the Caribbean islands of Guadeloupe and Martinique."
+  },
+  {
+   "id": "572847dd4b864d19001648bd",
+   "retrieved": [
+    "Amazon_rainforest#5",
+    "Amazon_rainforest#2",
+    "Economic_inequality#12"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "Betty Meggers"
+  },
+  {
+   "id": "5ad289c2d7d075001a4299a0",
+   "retrieved": [
+    "Force#41",
+    "Force#17",
+    "Force#14"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Friction is not caused by the gradients of potentials."
+  },
+  {
+   "id": "57112686b654c5140001fbd7",
+   "retrieved": [
+    "Steam_engine#9",
+    "Steam_engine#25",
+    "Steam_engine#12"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.4
+   },
+   "answer": "steam engines"
+  },
+  {
+   "id": "5ad26fafd7d075001a42942e",
+   "retrieved": [
+    "Rhine#7",
+    "Steam_engine#29",
+    "Amazon_rainforest#2"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The water is constantly visible along the entire length of the lake."
+  },
+  {
+   "id": "5a8925e53b2508001a72a4d2",
+   "retrieved": [
+    "Warsaw#25",
+    "Prime_number#7",
+    "Prime_number#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Rhind Papyrus"
+  },
+  {
+   "id": "57281bb84b864d190016449b",
+   "retrieved": [
+    "Jacksonville,_Florida#11",
+    "Warsaw#26",
+    "Warsaw#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "The residents in the city of Warsaw suffered from a lack of city services in the unincorporated suburbs."
+  },
+  {
+   "id": "5ad26f6ed7d075001a429424",
+   "retrieved": [
+    "Huguenot#16",
+    "Huguenot#31",
+    "Huguenot#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The smallest settlement of Huguenots in Ireland among major cities was in Waterford."
+  },
+  {
+   "id": "57269e3bf1498d1400e8e517",
+   "retrieved": [
+    "European_Union_law#16",
+    "European_Union_law#17",
+    "Economic_inequality#38"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5405405405405406
+   },
+   "answer": "If a Directive's deadline is not met, the member state cannot enforce conflicting laws, and a citizen may rely on the Directive in such an action (so called"
+  },
+  {
+   "id": "57111b95a58dae1900cd6c54",
+   "retrieved": [
+    "Huguenot#43",
+    "Steam_engine#33",
+    "Victoria_(Australia)#22"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.14285714285714285
+   },
+   "answer": "Thomas de Maiziere serves as the Premier of Victoria in the German cabinet."
+  },
+  {
+   "id": "572754fff1498d1400e8f660",
+   "retrieved": [
+    "Construction#18",
+    "Economic_inequality#25",
+    "Victoria_(Australia)#19"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The municipal building inspector"
+  },
+  {
+   "id": "5725db98ec44d21400f3d6c6",
+   "retrieved": [
+    "Fresno,_California#8",
+    "Immune_system#16",
+    "Southern_California#36"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "Kings Canyon Avenue and Clovis Avenue"
+  },
+  {
+   "id": "57299d1c1d04691400779582",
+   "retrieved": [
+    "Prime_number#26",
+    "Prime_number#0",
+    "Prime_number#28"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "The Gaussian integers"
+  },
+  {
+   "id": "5730876a396df9190009617b",
+   "retrieved": [
+    "Imperialism#6",
+    "Imperialism#19",
+    "Jacksonville,_Florida#12"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.625
+   },
+   "answer": "J. A. Hobson wanted the races of highest \"social efficiency\" to develop the world."
+  },
+  {
+   "id": "571cc5c45efbb31900334ddb",
+   "retrieved": [
+    "Oxygen#25",
+    "Oxygen#1",
+    "Immune_system#6"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.6153846153846154
+   },
+   "answer": "Organisms make peroxide and superoxide to destroy invading microbes."
+  },
+  {
+   "id": "5a5915043e1742001a15cf6a",
+   "retrieved": [
+    "Geology#0",
+    "Geology#10",
+    "Geology#20"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The youngest rock to metamorphosize is sedimentary rock."
+  },
+  {
+   "id": "5733cf61d058e614000b62eb",
+   "retrieved": [
+    "French_and_Indian_War#0",
+    "Huguenot#17",
+    "French_and_Indian_War#43"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.1
+   },
+   "answer": "The French and Indian War (1754-1763) saw the population of French North American colonies increase from approximately 60,0"
+  },
+  {
+   "id": "5ad27f33d7d075001a429754",
+   "retrieved": [
+    "Rhine#13",
+    "Victoria_(Australia)#5",
+    "Black_Death#2"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Victoria"
+  },
+  {
+   "id": "5730bb522461fd1900a9d012",
+   "retrieved": [
+    "Imperialism#36",
+    "Imperialism#3",
+    "Imperialism#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.16666666666666666
+   },
+   "answer": "The US expansion Westward could be viewed as a form of colonialism."
+  },
+  {
+   "id": "5a55234d134fea001a0e1974",
+   "retrieved": [
+    "Packet_switching#19",
+    "Sky_(United_Kingdom)#19",
+    "Force#40"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The major milestone was the establishment of the direct-to-home satellite service by BSkyB."
+  },
+  {
+   "id": "57379829c3c5551400e51f40",
+   "retrieved": [
+    "Force#33",
+    "Amazon_rainforest#15",
+    "Force#1"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2
+   },
+   "answer": "The weak field is 1013 times less than the strong field."
+  },
+  {
+   "id": "5ad4e4425b96ef001a10a575",
+   "retrieved": [
+    "Immune_system#44",
+    "Economic_inequality#15",
+    "Economic_inequality#39"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "When tyrosinase is expressed at low levels, it transforms certain skin cells (melanocytes) into tumors called melanomas."
+  },
+  {
+   "id": "573368e54776f41900660a55",
+   "retrieved": [
+    "Warsaw#23",
+    "Warsaw#24",
+    "Amazon_rainforest#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.18181818181818182
+   },
+   "answer": "The Bielany Forest is the last remnant of the Bielany Forest."
+  },
+  {
+   "id": "5a38d4b9a4b263001a8c194a",
+   "retrieved": [
+    "1973_oil_crisis#21",
+    "Warsaw#33",
+    "Immune_system#16"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The two small car models that didn't recover in 1974 were the Chevrolet Bel Air and the Ford Galaxie 500"
+  },
+  {
+   "id": "57267947f1498d1400e8e0ee",
+   "retrieved": [
+    "Geology#15",
+    "Geology#9",
+    "Geology#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.6666666666666666
+   },
+   "answer": "isotope studies provide insight into the geochemical evolution of rock units."
+  },
+  {
+   "id": "5725f00938643c19005aced8",
+   "retrieved": [
+    "Fresno,_California#15",
+    "Fresno,_California#13",
+    "Fresno,_California#5"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5454545454545454
+   },
+   "answer": "Kearney Boulevard is lined with tall palm trees."
+  },
+  {
+   "id": "572fc49d04bcaa1900d76ccd",
+   "retrieved": [
+    "Scottish_Parliament#15",
+    "Scottish_Parliament#10",
+    "Scottish_Parliament#31"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.14285714285714285
+   },
+   "answer": "MSPs who are not in the chamber when the division bell rings return to vote."
+  },
+  {
+   "id": "57111428b654c5140001fb01",
+   "retrieved": [
+    "Huguenot#36",
+    "Huguenot#9",
+    "Huguenot#8"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Not enough information provided to determine the exact number of Huguenots killed in Toulouse."
+  },
+  {
+   "id": "5a550b52134fea001a0e1846",
+   "retrieved": [
+    "Packet_switching#2",
+    "Packet_switching#5",
+    "Packet_switching#6"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Packets may arrive out of order because they are not guaranteed to be delivered in the correct order, which is a limitation of connectionless transmission."
+  },
+  {
+   "id": "572ff5fcb2c2fd140056865b",
+   "retrieved": [
+    "Rhine#18",
+    "Rhine#9",
+    "Rhine#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.15384615384615385
+   },
+   "answer": "The part of the Rhine that flows west at Katwijk is the Anterior Rhine."
+  },
+  {
+   "id": "5ad0278077cf76001a686be6",
+   "retrieved": [
+    "Scottish_Parliament#5",
+    "French_and_Indian_War#27",
+    "Force#16"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The down turned boat skylights are located in the Garden Lobby."
+  },
+  {
+   "id": "5a1c8753b4fb5d0018714669",
+   "retrieved": [
+    "Jacksonville,_Florida#9",
+    "Jacksonville,_Florida#0",
+    "Jacksonville,_Florida#10"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Jacksonville struggled as Jacksonville grew in popularity."
+  },
+  {
+   "id": "572820512ca10214002d9e74",
+   "retrieved": [
+    "Jacksonville,_Florida#3",
+    "Jacksonville,_Florida#14",
+    "Jacksonville,_Florida#1"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.3333333333333333
+   },
+   "answer": "The river that is completely contained inside Jacksonville is the Trout River."
+  },
+  {
+   "id": "5a823a7731013a001a33530a",
+   "retrieved": [
+    "Harvard_University#23",
+    "Harvard_University#24",
+    "University_of_Chicago#9"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Oxford and Cambridge have an intense rivalry in the sport of football."
+  },
+  {
+   "id": "5ad26103d7d075001a428fef",
+   "retrieved": [
+    "Force#3",
+    "Force#4",
+    "Force#0"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Sir Isaac Newton"
+  },
+  {
+   "id": "5725ca4389a1e219009abeb8",
+   "retrieved": [
+    "European_Union_law#3",
+    "European_Union_law#22",
+    "European_Union_law#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.12903225806451613
+   },
+   "answer": "The primary law of the EU applies mainly to the metropolitan territories of the member states, as well as certain islands and overseas territories, including Gibraltar and the Å"
+  },
+  {
+   "id": "5a6cef5a4eec6b001a80a6fe",
+   "retrieved": [
+    "Pharmacy#24",
+    "Pharmacy#23",
+    "Pharmacy#20"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Pharmacists in the United Kingdom are being paid less for their patient care skills, specifically Medication Therapy Management (MTM)."
+  },
+  {
+   "id": "5705eb3375f01819005e7764",
+   "retrieved": [
+    "Southern_California#6",
+    "Fresno,_California#9",
+    "Packet_switching#21"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Tower District"
+  },
+  {
+   "id": "5a67b759f038b7001ab0c43b",
+   "retrieved": [
+    "Private_school#19",
+    "Huguenot#8",
+    "Imperialism#12"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The apartheid era in South Africa abolished the legal form of \"Model C\" schools, which were formerly reserved for white children."
+  },
+  {
+   "id": "57111380a58dae1900cd6bd8",
+   "retrieved": [
+    "Huguenot#35",
+    "Huguenot#2",
+    "Yuan_dynasty#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.18181818181818182
+   },
+   "answer": "William Farel published a French Bible for the French Huguenots in 1523."
+  },
+  {
+   "id": "5ad4dd325b96ef001a10a4a9",
+   "retrieved": [
+    "University_of_Chicago#14",
+    "Victoria_(Australia)#2",
+    "Yuan_dynasty#8"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Victorian Legislative Council"
+  },
+  {
+   "id": "5705e33f52bb89140068964d",
+   "retrieved": [
+    "Southern_California#1",
+    "Private_school#22",
+    "Geology#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "There are 11 megaregions in the United States."
+  },
+  {
+   "id": "5729f39a6aef051400155150",
+   "retrieved": [
+    "Immune_system#17",
+    "Immune_system#16",
+    "Immune_system#43"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2222222222222222
+   },
+   "answer": "The toxin induced apoptosis in the target cell is granulysin."
+  },
+  {
+   "id": "5a57c667770dc0001aeefd66",
+   "retrieved": [
+    "Geology#0",
+    "Geology#16",
+    "Harvard_University#25"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "[1] Igneous rock\n[2] Sedimentary rock\n[3] Metamorphic rock"
+  },
+  {
+   "id": "57268220f1498d1400e8e216",
+   "retrieved": [
+    "Geology#20",
+    "Geology#19",
+    "Geology#15"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "biostratigraphers"
+  },
+  {
+   "id": "5ad22a95d7d075001a4285da",
+   "retrieved": [
+    "Oxygen#2",
+    "Oxygen#31",
+    "Steam_engine#37"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "John Mayow proved that air is necessary for combustion."
+  },
+  {
+   "id": "572a03a06aef0514001551ac",
+   "retrieved": [
+    "Amazon_rainforest#15",
+    "Amazon_rainforest#3",
+    "Amazon_rainforest#19"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "2100"
+  },
+  {
+   "id": "5ad3a16d604f3c001a3fe9e1",
+   "retrieved": [
+    "French_and_Indian_War#2",
+    "French_and_Indian_War#24",
+    "French_and_Indian_War#28"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "In 1755"
+  },
+  {
+   "id": "5ad3f5b0604f3c001a3ff9ad",
+   "retrieved": [
+    "Normans#17",
+    "Normans#5",
+    "Computational_complexity_theory#7"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Normans made fun of the Latin language."
+  },
+  {
+   "id": "5a669b3df038b7001ab0c04e",
+   "retrieved": [
+    "Packet_switching#20",
+    "Packet_switching#11",
+    "Packet_switching#10"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The first Internet2 Network was created with the NLR project."
+  },
+  {
+   "id": "5728ec6a4b864d19001650ac",
+   "retrieved": [
+    "Civil_disobedience#24",
+    "Civil_disobedience#17",
+    "Civil_disobedience#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.3333333333333333,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.17142857142857143
+   },
+   "answer": "The result of the disobedience protesting the nuclear site was that the arrested persons were found guilty and given suspended sentences, conditional on their not reentering the test site"
+  },
+  {
+   "id": "5709686c200fba1400367f79",
+   "retrieved": [
+    "Sky_(United_Kingdom)#12",
+    "Sky_(United_Kingdom)#10",
+    "Sky_(United_Kingdom)#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2857142857142857
+   },
+   "answer": "BSkyB was having issues with Thomson."
+  },
+  {
+   "id": "571cc3dedd7acb1400e4c146",
+   "retrieved": [
+    "Oxygen#24",
+    "Oxygen#12",
+    "Oxygen#15"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "triplet O2 have a magnetic character because of the spin magnetic moments of the unpaired electrons in the molecule."
+  },
+  {
+   "id": "5728f9882ca10214002dab5a",
+   "retrieved": [
+    "Immune_system#5",
+    "Immune_system#3",
+    "Immune_system#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The innate immune system identifies microbes and triggers immune response by recognizing them as antigens."
+  },
+  {
+   "id": "57106d2fb654c5140001f8f2",
+   "retrieved": [
+    "Huguenot#0",
+    "French_and_Indian_War#44",
+    "French_and_Indian_War#42"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2857142857142857
+   },
+   "answer": "The Royal Proclamation of 1763"
+  },
+  {
+   "id": "57284618ff5b5019007da0a9",
+   "retrieved": [
+    "University_of_Chicago#19",
+    "Harvard_University#16",
+    "Private_school#25"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.125
+   },
+   "answer": "The university saw a drop in applicants because of the early admissions program, which was believed to disadvantage low-income and under-represented minority applicants applying to selective universities"
+  },
+  {
+   "id": "5729d878af94a219006aa66e",
+   "retrieved": [
+    "Economic_inequality#4",
+    "Economic_inequality#17",
+    "Economic_inequality#41"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "concentrate wealth, pass environmental costs on to society, and abuse both workers and consumers"
+  },
+  {
+   "id": "57107e6ca58dae1900cd69f3",
+   "retrieved": [
+    "Huguenot#9",
+    "Huguenot#38",
+    "Computational_complexity_theory#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.625
+   },
+   "answer": "The worst example of Huguenot persecution was the St. Bartholomew's Day massacre."
+  },
+  {
+   "id": "5726926a5951b619008f770a",
+   "retrieved": [
+    "European_Union_law#7",
+    "European_Union_law#6",
+    "European_Union_law#1"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.4444444444444444
+   },
+   "answer": "The main case that resulted in the censuring of the Santer Commission was Commission v Edith Cresson."
+  },
+  {
+   "id": "5728202c4b864d19001644f0",
+   "retrieved": [
+    "Civil_disobedience#10",
+    "Civil_disobedience#7",
+    "Civil_disobedience#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.25
+   },
+   "answer": "Civil disobedience pertains to a wide range of topics, including political movements, social activism, and cultural change."
+  },
+  {
+   "id": "5ad3a733604f3c001a3feac9",
+   "retrieved": [
+    "French_and_Indian_War#10",
+    "French_and_Indian_War#9",
+    "Economic_inequality#43"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "They are not the Siouan-speaking Catawba, Muskogee-speaking Creek, and Choctaw tribes."
+  },
+  {
+   "id": "5ad3e83e604f3c001a3ff63f",
+   "retrieved": [
+    "Steam_engine#3",
+    "Steam_engine#4",
+    "Steam_engine#42"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "jet engines are used to supply water to the boiler during operation"
+  },
+  {
+   "id": "5ad28846d7d075001a42992e",
+   "retrieved": [
+    "Force#38",
+    "Force#4",
+    "Force#6"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Newton's First Law of Motion"
+  },
+  {
+   "id": "572826634b864d19001645c0",
+   "retrieved": [
+    "Jacksonville,_Florida#19",
+    "Jacksonville,_Florida#0",
+    "Jacksonville,_Florida#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.16666666666666666
+   },
+   "answer": "Jacksonville's Filipino population ranks 12th in Florida."
+  },
+  {
+   "id": "57299ec43f37b3190047850f",
+   "retrieved": [
+    "Prime_number#27",
+    "Prime_number#28",
+    "Prime_number#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "prime ideals"
+  },
+  {
+   "id": "57288428ff5b5019007da28f",
+   "retrieved": [
+    "Yuan_dynasty#36",
+    "Warsaw#25",
+    "Warsaw#9"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Yuan banned the practice of Jewish medicine."
+  },
+  {
+   "id": "5a63787868151a001a9222fc",
+   "retrieved": [
+    "Fresno,_California#1",
+    "Immune_system#32",
+    "Victoria_(Australia)#16"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The new railroad in Victoria triggered the establishment of a store around the station and the store grew the town of Fresno Station, later called Fresno."
+  },
+  {
+   "id": "573784fa1c45671900574487",
+   "retrieved": [
+    "Force#23",
+    "Force#24",
+    "Force#25"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2
+   },
+   "answer": "At the surface of the Earth, an object's mass is proportional to the gravitational acceleration due to the Earth."
+  },
+  {
+   "id": "57113f83b654c5140001fc2c",
+   "retrieved": [
+    "Steam_engine#4",
+    "Steam_engine#9",
+    "Huguenot#34"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.11764705882352941
+   },
+   "answer": "The product that was notably shipped in vessels equipped with double and triple expansion engines was coal."
+  },
+  {
+   "id": "571093aba58dae1900cd6a5c",
+   "retrieved": [
+    "Huguenot#18",
+    "Huguenot#10",
+    "Immune_system#41"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.4
+   },
+   "answer": "Henry IV"
+  },
+  {
+   "id": "571ccd9b5efbb31900334dfc",
+   "retrieved": [
+    "Oxygen#31",
+    "Oxygen#30",
+    "Intergovernmental_Panel_on_Climate_Change#10"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.13333333333333333
+   },
+   "answer": "The sieve method of gas production is used to produce nearly pure oxygen gas."
+  },
+  {
+   "id": "5a25eed2c93d92001a400349",
+   "retrieved": [
+    "Construction#17",
+    "Construction#9",
+    "Construction#19"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Before hiring a contractor, D&B contractors also provide a list of requirements for a project, giving an overall view of the project's goals."
+  },
+  {
+   "id": "572989846aef051400154fc0",
+   "retrieved": [
+    "Prime_number#16",
+    "Prime_number#6",
+    "Prime_number#17"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "The zeta function"
+  },
+  {
+   "id": "57373a9fc3c5551400e51e7b",
+   "retrieved": [
+    "Force#1",
+    "Force#36",
+    "Force#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2857142857142857
+   },
+   "answer": "Partical physics has made to describe sub-atomic forces using the Standard Model."
+  },
+  {
+   "id": "5acfef9577cf76001a6865a2",
+   "retrieved": [
+    "Islamism#36",
+    "Immune_system#8",
+    "Sky_(United_Kingdom)#19"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "HT targets the opinion of the public through its ideological struggle and the establishment of a \"change of the government\" in Jordan and Egypt."
+  },
+  {
+   "id": "570961aa200fba1400367f18",
+   "retrieved": [
+    "Sky_(United_Kingdom)#7",
+    "Sky_(United_Kingdom)#17",
+    "Sky_(United_Kingdom)#19"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.3333333333333333
+   },
+   "answer": "BSkyB's digital service"
+  },
+  {
+   "id": "5ad0331877cf76001a686e16",
+   "retrieved": [
+    "Warsaw#11",
+    "Imperialism#15",
+    "Warsaw#3"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The \"Bricks for Warsaw\" campaign was developed in 1980."
+  },
+  {
+   "id": "56e1b8f3e3433e14004230e7",
+   "retrieved": [
+    "Computational_complexity_theory#19",
+    "Computational_complexity_theory#10",
+    "Computational_complexity_theory#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.3333333333333333
+   },
+   "answer": "Case complexity likelihoods provide variable probabilities of the communication complexity measure."
+  },
+  {
+   "id": "5ad2741ed7d075001a4294d7",
+   "retrieved": [
+    "Rhine#8",
+    "Rhine#7",
+    "Rhine#3"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Rhine Falls"
+  },
+  {
+   "id": "5a3e3405378766001a0024e4",
+   "retrieved": [
+    "Intergovernmental_Panel_on_Climate_Change#6",
+    "Oxygen#17",
+    "Southern_California#19"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Climate models predict that global mean surface air temperature will increase by about 0.3 to 0.6 °C over the next 100 years"
+  },
+  {
+   "id": "5727e9523acd2414000def99",
+   "retrieved": [
+    "Economic_inequality#4",
+    "Economic_inequality#2",
+    "Economic_inequality#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.41379310344827586
+   },
+   "answer": "In a market with variously skilled workers, income is determined by the marginal value added by each economic actor (worker, capitalist/business owner, landlord)."
+  },
+  {
+   "id": "5a2c0e0dbfd06b001a5ae9b2",
+   "retrieved": [
+    "Sky_(United_Kingdom)#7",
+    "Intergovernmental_Panel_on_Climate_Change#15",
+    "Private_school#0"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Michael Grade"
+  },
+  {
+   "id": "57115dbe2419e314009555a6",
+   "retrieved": [
+    "Steam_engine#30",
+    "Steam_engine#37",
+    "Steam_engine#24"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "Boulton"
+  },
+  {
+   "id": "5727c0402ca10214002d9566",
+   "retrieved": [
+    "Harvard_University#6",
+    "Force#0",
+    "Scottish_Parliament#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Common Sense Realism of Scottish philosophers"
+  },
+  {
+   "id": "5711541350c2381900b54a70",
+   "retrieved": [
+    "Steam_engine#21",
+    "University_of_Chicago#34",
+    "Scottish_Parliament#35"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "Arthur Woolf was a British engineer and inventor."
+  },
+  {
+   "id": "5728fb6a1d04691400778ef5",
+   "retrieved": [
+    "Civil_disobedience#9",
+    "Civil_disobedience#10",
+    "Civil_disobedience#4"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2222222222222222
+   },
+   "answer": "The need to avoid violence in civil disobedience."
+  },
+  {
+   "id": "571ce6655efbb31900334e38",
+   "retrieved": [
+    "Oxygen#42",
+    "Oxygen#36",
+    "Oxygen#37"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "50%"
+  },
+  {
+   "id": "56ddde6b9a695914005b962c",
+   "retrieved": [
+    "Normans#0",
+    "Black_Death#13",
+    "Normans#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.42857142857142855
+   },
+   "answer": "The Normans first gained their separate identity in the 10th century."
+  },
+  {
+   "id": "573776eec3c5551400e51eed",
+   "retrieved": [
+    "Force#16",
+    "University_of_Chicago#22",
+    "Scottish_Parliament#5"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.4
+   },
+   "answer": "The canonball dropped from the crow's nest of a ship actually lands at the foot of the mast of the ship."
+  },
+  {
+   "id": "5acfed0b77cf76001a686524",
+   "retrieved": [
+    "Islamism#25",
+    "Islamism#26",
+    "Force#34"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Hamas"
+  },
+  {
+   "id": "56de3dbacffd8e1900b4b6d2",
+   "retrieved": [
+    "Normans#22",
+    "Normans#1",
+    "Normans#6"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Normandy"
+  },
+  {
+   "id": "572ffb02b2c2fd14005686b7",
+   "retrieved": [
+    "Rhine#25",
+    "Rhine#24",
+    "Packet_switching#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.16
+   },
+   "answer": "The Alpine orogeny developed in the rift system that developed in the Upper Rhine Graben, in southwest Germany and eastern France and the Lower Rhine Embayment"
+  },
+  {
+   "id": "572648e8dd62a815002e8079",
+   "retrieved": [
+    "Ctenophora#0",
+    "Ctenophora#12",
+    "Pharmacy#0"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.3333333333333333
+   },
+   "answer": "In Greek, the word ctenophore means \"comb-bearing\" or \"comb-like\"."
+  },
+  {
+   "id": "5728ed94ff5b5019007da97c",
+   "retrieved": [
+    "Civil_disobedience#19",
+    "Civil_disobedience#11",
+    "Civil_disobedience#7"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.1935483870967742
+   },
+   "answer": "Some people chose to go to jail for their disobedience because they believed it was necessary to continue their protest and remind their countrymen of injustice."
+  },
+  {
+   "id": "57115b2850c2381900b54a83",
+   "retrieved": [
+    "Steam_engine#26",
+    "Steam_engine#33",
+    "Steam_engine#1"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "John Smeaton"
+  },
+  {
+   "id": "572a13841d0469140077973d",
+   "retrieved": [
+    "Economic_inequality#33",
+    "Economic_inequality#16",
+    "Economic_inequality#39"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "Thomas Piketty"
+  },
+  {
+   "id": "5a564b1e6349e2001acdcd13",
+   "retrieved": [
+    "Packet_switching#2",
+    "Packet_switching#5",
+    "Packet_switching#15"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Packet mode communications are not implemented when there is no intermediate forwarding node (packet switch or router) to forward the packets."
+  },
+  {
+   "id": "5730a314069b5314008321ef",
+   "retrieved": [
+    "Imperialism#21",
+    "Imperialism#4",
+    "Southern_California#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The geographic scholars worked for the European empire."
+  },
+  {
+   "id": "5a0c958bf5590b0018dab47c",
+   "retrieved": [
+    "Amazon_rainforest#16",
+    "French_and_Indian_War#32",
+    "Geology#21"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "modern settlements continue to be destroyed by deforestation and ecocide."
+  },
+  {
+   "id": "5a6398fd7f3c80001a150af1",
+   "retrieved": [
+    "Victoria_(Australia)#19",
+    "Victoria_(Australia)#14",
+    "Southern_California#32"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "There are also several smaller freight operators and numerous tourist railways operating over lines which were once parts of a state-owned system."
+  },
+  {
+   "id": "5a5909b13e1742001a15cf4f",
+   "retrieved": [
+    "Geology#0",
+    "Geology#10",
+    "Geology#20"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Rock units under vertical pressure shorten and become thicker."
+  },
+  {
+   "id": "572fda6fb2c2fd140056850c",
+   "retrieved": [
+    "Scottish_Parliament#34",
+    "Scottish_Parliament#16",
+    "European_Union_law#8"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "The d'Hondt method"
+  },
+  {
+   "id": "5ad03a3e77cf76001a686e75",
+   "retrieved": [
+    "Imperialism#33",
+    "Imperialism#6",
+    "University_of_Chicago#29"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Social Darwinism and theories of race were the ideologies and philosophies that justified imperialism and the expansion of the British Empire."
+  },
+  {
+   "id": "5705eee952bb8914006896e1",
+   "retrieved": [
+    "Scottish_Parliament#22",
+    "European_Union_law#25",
+    "Pharmacy#7"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2
+   },
+   "answer": "The legislation passed in 1850 was the Social Charter."
+  },
+  {
+   "id": "57097051ed30961900e84132",
+   "retrieved": [
+    "Sky_(United_Kingdom)#17",
+    "Sky_(United_Kingdom)#11",
+    "Sky_(United_Kingdom)#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5454545454545454
+   },
+   "answer": "The digital service was launched on 1 October 1998."
+  },
+  {
+   "id": "57299326af94a219006aa519",
+   "retrieved": [
+    "Prime_number#20",
+    "Prime_number#23",
+    "Prime_number#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.6666666666666666
+   },
+   "answer": "prime number generators"
+  },
+  {
+   "id": "572a0e4b6aef051400155217",
+   "retrieved": [
+    "Immune_system#43",
+    "Immune_system#31",
+    "Immune_system#14"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Molecules of the host cell can be masked with the molecules of the host cell to evade detection by the immune system."
+  },
+  {
+   "id": "572657d9dd62a815002e8232",
+   "retrieved": [
+    "Geology#0",
+    "Geology#20",
+    "Rhine#30"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The three types of rock are re-melted, and sedimentary rock is formed."
+  },
+  {
+   "id": "5729d609af94a219006aa663",
+   "retrieved": [
+    "Economic_inequality#3",
+    "Immune_system#21",
+    "Economic_inequality#28"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.42424242424242425
+   },
+   "answer": "The trend that increases the organic composition of capital over the long term is the substitution of capital equipment for labor under competitive pressure to reduce costs and maximize profits."
+  },
+  {
+   "id": "5728f50baf94a219006a9e58",
+   "retrieved": [
+    "Civil_disobedience#25",
+    "Computational_complexity_theory#16",
+    "Civil_disobedience#23"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "To give more punishment, one would want to punish the offender for the crime they committed, as this would help to deter others from committing similar crimes."
+  },
+  {
+   "id": "572849b4ff5b5019007da0f3",
+   "retrieved": [
+    "University_of_Chicago#8",
+    "University_of_Chicago#18",
+    "Harvard_University#14"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.375
+   },
+   "answer": "The university announced to everyone in 2008 that it would establish the Milton Friedman Institute."
+  },
+  {
+   "id": "572a0a686aef0514001551ed",
+   "retrieved": [
+    "Immune_system#39",
+    "Immune_system#32",
+    "Immune_system#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Robert Koch"
+  },
+  {
+   "id": "572fe9b3947a6a140053cde3",
+   "retrieved": [
+    "Rhine#8",
+    "Rhine#9",
+    "Warsaw#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.09523809523809523
+   },
+   "answer": "The highest point of the Rhine basin is the \"Redutowa\" bus depot, district of Wola, located on the left side of the city."
+  },
+  {
+   "id": "57271c235951b619008f860c",
+   "retrieved": [
+    "Civil_disobedience#0",
+    "Civil_disobedience#9",
+    "Civil_disobedience#10"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.09090909090909091
+   },
+   "answer": "The example of major civil disobedience in South Africa is the 2003 Rose Revolution in Georgia."
+  },
+  {
+   "id": "5a2c0c2fbfd06b001a5ae99c",
+   "retrieved": [
+    "Sky_(United_Kingdom)#1",
+    "Private_school#17",
+    "Scottish_Parliament#34"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The six total packages available to broadcasters were the Premier League packages."
+  },
+  {
+   "id": "5a679cc7f038b7001ab0c347",
+   "retrieved": [
+    "Private_school#10",
+    "Private_school#16",
+    "Victoria_(Australia)#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The ASER report showed that people in Victoria, Australia, feel that private schools are not as good as government schools."
+  },
+  {
+   "id": "5ad4d8d65b96ef001a10a362",
+   "retrieved": [
+    "Warsaw#18",
+    "Warsaw#19",
+    "Warsaw#21"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Banki Palace was built in the late 17th century."
+  },
+  {
+   "id": "56de148dcffd8e1900b4b5bd",
+   "retrieved": [
+    "Normans#11",
+    "Normans#12",
+    "Normans#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Dyrrachium fell to the Normans in 1085."
+  },
+  {
+   "id": "572ff35f947a6a140053ce69",
+   "retrieved": [
+    "Rhine#14",
+    "Rhine#5",
+    "Rhine#7"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2
+   },
+   "answer": "The famous rock called that the Rhine flows around is Lorelei."
+  },
+  {
+   "id": "57275411dd62a815002e9b30",
+   "retrieved": [
+    "Construction#17",
+    "Construction#12",
+    "Construction#11"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.13333333333333333
+   },
+   "answer": "The owner produces a list of requirements for a project, giving an overall view of the project's goals."
+  },
+  {
+   "id": "572fbfa504bcaa1900d76c76",
+   "retrieved": [
+    "Scottish_Parliament#0",
+    "Scottish_Parliament#11",
+    "Scottish_Parliament#12"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.3333333333333333,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "NOT FOUND"
+  },
+  {
+   "id": "572ff35f947a6a140053ce6a",
+   "retrieved": [
+    "Rhine#14",
+    "Rhine#9",
+    "Rhine#38"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The famous rock the Rhine flows around is the Rhine Gorge."
+  },
+  {
+   "id": "572944e03f37b319004781e3",
+   "retrieved": [
+    "Intergovernmental_Panel_on_Climate_Change#16",
+    "Intergovernmental_Panel_on_Climate_Change#13",
+    "Pharmacy#3"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "There were 12 Medieval Warm Period reconstructions used in the IPCC Fourth Assessment Report (AR4) published in 2007."
+  },
+  {
+   "id": "5730909d8ab72b1400f9c58b",
+   "retrieved": [
+    "Imperialism#12",
+    "Imperialism#3",
+    "Imperialism#11"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.3333333333333333,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.06666666666666667
+   },
+   "answer": "The Western empires in Africa provided an incentive to colonize Africa by promoting, assisting, and legitimizing the extension of French and British power into West Africa."
+  },
+  {
+   "id": "5727e8424b864d1900163fc0",
+   "retrieved": [
+    "Economic_inequality#1",
+    "European_Union_law#15",
+    "Economic_inequality#25"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "According to the passages, there are 60% of Americans who grew up in substantial privilege."
+  },
+  {
+   "id": "572a070c6aef0514001551c9",
+   "retrieved": [
+    "Economic_inequality#22",
+    "Economic_inequality#40",
+    "Warsaw#15"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.13333333333333333
+   },
+   "answer": "The pattern of higher income-longer lives still holds true in the middle income countries."
+  },
+  {
+   "id": "5ad4ea425b96ef001a10a62a",
+   "retrieved": [
+    "Immune_system#24",
+    "Force#0",
+    "Prime_number#14"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The answer is not affected by natural light and dark cycles."
+  },
+  {
+   "id": "5726a5525951b619008f78e1",
+   "retrieved": [
+    "European_Union_law#26",
+    "European_Union_law#7",
+    "European_Union_law#16"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.08333333333333333
+   },
+   "answer": "The Works Council Directive required the UK to consult with the workforce before implementing certain policies, such as parental leave and equal opportunities."
+  },
+  {
+   "id": "5a1c861fb4fb5d0018714656",
+   "retrieved": [
+    "Jacksonville,_Florida#8",
+    "Jacksonville,_Florida#13",
+    "Fresno,_California#23"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The fire left 2000 people homeless in Jacksonville, Florida."
+  },
+  {
+   "id": "5733eb34d058e614000b65ce",
+   "retrieved": [
+    "French_and_Indian_War#19",
+    "French_and_Indian_War#28",
+    "French_and_Indian_War#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.36363636363636365
+   },
+   "answer": "The Iroquois gave Johnson the title of \"Warraghiggey\" in 1746."
+  },
+  {
+   "id": "57107e6ca58dae1900cd69f5",
+   "retrieved": [
+    "Huguenot#42",
+    "Huguenot#11",
+    "Huguenot#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.3333333333333333,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.34782608695652173
+   },
+   "answer": "The Huguenots defended themselves by forming their own militia and using their religious beliefs to protect themselves from persecution."
+  },
+  {
+   "id": "573093598ab72b1400f9c5b2",
+   "retrieved": [
+    "Imperialism#13",
+    "Islamism#19",
+    "Imperialism#1"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.3157894736842105
+   },
+   "answer": "Regimes fight against cultural imperialism by banning the use of foreign popular culture, controlling the internet, and using soft power to influence the people's expectations of life and"
+  },
+  {
+   "id": "5727500f708984140094dc00",
+   "retrieved": [
+    "Private_school#16",
+    "Private_school#2",
+    "Private_school#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2857142857142857
+   },
+   "answer": "The revised Manual of Regulations for Private Schools was released in August 1992."
+  },
+  {
+   "id": "571077ecb654c5140001f90c",
+   "retrieved": [
+    "Huguenot#4",
+    "Imperialism#22",
+    "Huguenot#29"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.42105263157894735
+   },
+   "answer": "The Dutch East India Company helped settle Huguenots near the Cape of Good Hope in South Africa."
+  },
+  {
+   "id": "57111713a58dae1900cd6c01",
+   "retrieved": [
+    "Huguenot#22",
+    "French_and_Indian_War#0",
+    "Huguenot#39"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.3333333333333333,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.42424242424242425
+   },
+   "answer": "Huguenot settlers were assimilated into North American society at large by marrying outside their immediate French communities and adapting quickly to the local culture."
+  },
+  {
+   "id": "5730035e04bcaa1900d77003",
+   "retrieved": [
+    "Islamism#15",
+    "Islamism#29",
+    "Islamism#2"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Muslim Brotherhood was founded by Abbassi Madani in 1989."
+  },
+  {
+   "id": "57339dd94776f41900660ed0",
+   "retrieved": [
+    "Warsaw#40",
+    "Intergovernmental_Panel_on_Climate_Change#17",
+    "Immune_system#41"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Type I hypersensitivity"
+  },
+  {
+   "id": "5725c95f38643c19005accf5",
+   "retrieved": [
+    "Amazon_rainforest#5",
+    "Packet_switching#16",
+    "Steam_engine#6"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "A larger population would need to be supported by a more extensive network of X.25 connections."
+  },
+  {
+   "id": "5a2ed42fa83784001a7d24f8",
+   "retrieved": [
+    "Black_Death#21",
+    "French_and_Indian_War#0",
+    "Imperialism#29"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Russia"
+  },
+  {
+   "id": "5a0c7d74f5590b0018dab433",
+   "retrieved": [
+    "Amazon_rainforest#8",
+    "Ctenophora#20",
+    "Ctenophora#1"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Brazil"
+  },
+  {
+   "id": "571127a5a58dae1900cd6cc5",
+   "retrieved": [
+    "Steam_engine#20",
+    "Steam_engine#2",
+    "Yuan_dynasty#24"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.46153846153846156
+   },
+   "answer": "The first railway trip in the world occurred on 21 February 1804."
+  },
+  {
+   "id": "57287fec4b864d1900164a3f",
+   "retrieved": [
+    "Yuan_dynasty#32",
+    "Islamism#38",
+    "Normans#38"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The U.S. government has engaged in efforts to counter Islamism, or violent Islamism, since 2001."
+  },
+  {
+   "id": "5a669a2cf038b7001ab0c048",
+   "retrieved": [
+    "Packet_switching#19",
+    "Packet_switching#21",
+    "Packet_switching#22"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The National Science Foundation (NSF) was a major milestone for the Internet backbone."
+  },
+  {
+   "id": "57109180a58dae1900cd6a42",
+   "retrieved": [
+    "Huguenot#16",
+    "Fresno,_California#13",
+    "Immune_system#35"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "D'Olier Street"
+  },
+  {
+   "id": "5730285a04bcaa1900d7726d",
+   "retrieved": [
+    "Islamism#29",
+    "Islamism#33",
+    "Sky_(United_Kingdom)#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.47058823529411764
+   },
+   "answer": "The acronym FIS stands for Front Islamique de Salut (Islamic Salvation Front) in Algeria."
+  },
+  {
+   "id": "572a1fe16aef0514001552d2",
+   "retrieved": [
+    "Economic_inequality#40",
+    "Southern_California#24",
+    "Immune_system#41"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Type I hypersensitivity"
+  },
+  {
+   "id": "57308cf88ab72b1400f9c577",
+   "retrieved": [
+    "Imperialism#8",
+    "Intergovernmental_Panel_on_Climate_Change#21",
+    "Imperialism#21"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Tropical climate"
+  },
+  {
+   "id": "572827fc3acd2414000df5bc",
+   "retrieved": [
+    "Jacksonville,_Florida#10",
+    "Jacksonville,_Florida#11",
+    "Jacksonville,_Florida#0"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Jacksonville's city residents are younger than 18."
+  },
+  {
+   "id": "5ad254a5d7d075001a428d24",
+   "retrieved": [
+    "Oxygen#22",
+    "Oxygen#25",
+    "Oxygen#1"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Paleoclimatologists"
+  },
+  {
+   "id": "57299c2c6aef051400155024",
+   "retrieved": [
+    "Prime_number#25",
+    "Oxygen#0",
+    "Oxygen#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.7894736842105263
+   },
+   "answer": "An element is irreducible under the condition when it cannot be written as a product of two ring elements that are not units."
+  },
+  {
+   "id": "572885023acd2414000dfa84",
+   "retrieved": [
+    "Yuan_dynasty#44",
+    "Yuan_dynasty#26",
+    "Yuan_dynasty#43"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.2
+   },
+   "answer": "The Northern Chinese were ranked lower in the class system."
+  },
+  {
+   "id": "5728eef92ca10214002daab2",
+   "retrieved": [
+    "Civil_disobedience#18",
+    "Islamism#37",
+    "Steam_engine#31"
+   ],
+   "scores": {
+    "retrieval_hit": 0.0,
+    "retrieval_rr": 0.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "compounding"
+  },
+  {
+   "id": "5a67b94bf038b7001ab0c444",
+   "retrieved": [
+    "Private_school#20",
+    "Victoria_(Australia)#17",
+    "Private_school#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "10%"
+  },
+  {
+   "id": "5725c91e38643c19005acceb",
+   "retrieved": [
+    "Amazon_rainforest#1",
+    "Ctenophora#4",
+    "Ctenophora#30"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.6153846153846154
+   },
+   "answer": "The Cretaceous-Paleogene extinction event happened 66 million years ago."
+  },
+  {
+   "id": "571c8eb9dd7acb1400e4c0f6",
+   "retrieved": [
+    "Oxygen#13",
+    "Oxygen#4",
+    "Oxygen#11"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2727272727272727
+   },
+   "answer": "Lavoisier concluded that combustion consumed part of the air, specifically the vital air, which was essential to combustion and respiration."
+  },
+  {
+   "id": "5ad3f03c604f3c001a3ff82c",
+   "retrieved": [
+    "Steam_engine#14",
+    "Steam_engine#32",
+    "Steam_engine#45"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "One event"
+  },
+  {
+   "id": "5727c94bff5b5019007d954d",
+   "retrieved": [
+    "Jacksonville,_Florida#0",
+    "Jacksonville,_Florida#14",
+    "Jacksonville,_Florida#11"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5
+   },
+   "answer": "Jacksonville resides in the county of Duval."
+  },
+  {
+   "id": "572855973acd2414000df925",
+   "retrieved": [
+    "University_of_Chicago#16",
+    "University_of_Chicago#0",
+    "Private_school#2"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5454545454545454
+   },
+   "answer": "The University of Chicago School Mathematics Project"
+  },
+  {
+   "id": "57286ec63acd2414000df9d1",
+   "retrieved": [
+    "University_of_Chicago#31",
+    "Harvard_University#22",
+    "Harvard_University#1"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.3076923076923077
+   },
+   "answer": "Alumni of the University of Harvard include Carl Sagan and Edwin Hubble."
+  },
+  {
+   "id": "5ad13ef3645df0001a2d138d",
+   "retrieved": [
+    "European_Union_law#13",
+    "European_Union_law#15",
+    "European_Union_law#17"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The year citizens or corporations were said to have been able to bring claims against other non-state parties was 1986."
+  },
+  {
+   "id": "570961aa200fba1400367f19",
+   "retrieved": [
+    "Sky_(United_Kingdom)#7",
+    "Sky_(United_Kingdom)#19",
+    "Sky_(United_Kingdom)#12"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.15384615384615385
+   },
+   "answer": "BSkyB had BSkyB service in 10 million households in 2010."
+  },
+  {
+   "id": "57332b66d058e614000b5758",
+   "retrieved": [
+    "Warsaw#8",
+    "Rhine#41",
+    "Warsaw#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "4 August 1915 until November 1918"
+  },
+  {
+   "id": "572a07c11d046914007796d5",
+   "retrieved": [
+    "Amazon_rainforest#17",
+    "Islamism#31",
+    "Amazon_rainforest#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "remote sensing"
+  },
+  {
+   "id": "5726f868dd62a815002e9684",
+   "retrieved": [
+    "Pharmacy#23",
+    "Pharmacy#11",
+    "Pharmacy#12"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5161290322580645
+   },
+   "answer": "The importance of the pharmacist in coming decades will be to become more integral within the health care system, providing more comprehensive care for patients."
+  },
+  {
+   "id": "5726f96ddd62a815002e969b",
+   "retrieved": [
+    "Pharmacy#24",
+    "Force#29",
+    "Pharmacy#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.06666666666666667
+   },
+   "answer": "The fields that have increased in influence on pharmacy in the United States are consultant pharmacy practice, which focuses on medication regimen review (i.e. \"cognitive services"
+  },
+  {
+   "id": "5ad40d28604f3c001a4000b6",
+   "retrieved": [
+    "Yuan_dynasty#44",
+    "Imperialism#29",
+    "Pharmacy#4"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Northern Chinese were ranked lower in the class system."
+  },
+  {
+   "id": "5725be0f271a42140099d118",
+   "retrieved": [
+    "Amazon_rainforest#1",
+    "Imperialism#8",
+    "Southern_California#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.3076923076923077
+   },
+   "answer": "The tropical region has allowed for the expansion of the savanna region into the tropics."
+  },
+  {
+   "id": "5ad3c637604f3c001a3ff01a",
+   "retrieved": [
+    "Steam_engine#1",
+    "Oxygen#37",
+    "Pharmacy#7"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The first commercially successful true engine, in that it could generate power and transmit it to a machine, was the atmospheric engine, invented by Thomas Newcomen around"
+  },
+  {
+   "id": "5ad26dbcd7d075001a4293d6",
+   "retrieved": [
+    "Huguenot#41",
+    "Huguenot#16",
+    "Huguenot#22"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Huguenot Church of Norwich"
+  },
+  {
+   "id": "5737804dc3c5551400e51f0f",
+   "retrieved": [
+    "Force#21",
+    "Force#22",
+    "Force#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "There are four fundamental interactions in the universe."
+  },
+  {
+   "id": "57115f0a50c2381900b54aa8",
+   "retrieved": [
+    "Steam_engine#32",
+    "1973_oil_crisis#7",
+    "Southern_California#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Southern California"
+  },
+  {
+   "id": "5ad14468645df0001a2d148a",
+   "retrieved": [
+    "European_Union_law#18",
+    "European_Union_law#20",
+    "European_Union_law#1"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The entity that did not develop the principles of European Union law is the European Court of Justice."
+  },
+  {
+   "id": "572649d8f1498d1400e8db39",
+   "retrieved": [
+    "1973_oil_crisis#10",
+    "Steam_engine#19",
+    "Steam_engine#13"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The UK"
+  },
+  {
+   "id": "5ad0426c77cf76001a686f1f",
+   "retrieved": [
+    "Scottish_Parliament#32",
+    "Scottish_Parliament#31",
+    "Computational_complexity_theory#2"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The First Minister."
+  },
+  {
+   "id": "56e1b754cd28a01900c67ac0",
+   "retrieved": [
+    "Computational_complexity_theory#18",
+    "Computational_complexity_theory#6",
+    "Computational_complexity_theory#7"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.25
+   },
+   "answer": "Decision tree is an example of a complexity measure."
+  },
+  {
+   "id": "5a63835a68151a001a92232c",
+   "retrieved": [
+    "Victoria_(Australia)#8",
+    "European_Union_law#5",
+    "Victoria_(Australia)#15"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Victorian Constitution Act 1855 was enacted in 1855."
+  },
+  {
+   "id": "5ad3b1be604f3c001a3feced",
+   "retrieved": [
+    "French_and_Indian_War#25",
+    "Warsaw#7",
+    "Warsaw#38"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The congress was not important for the unification of the colonies in the war that was unfolding."
+  },
+  {
+   "id": "5ad25963d7d075001a428e0c",
+   "retrieved": [
+    "Huguenot#20",
+    "Huguenot#9",
+    "Huguenot#24"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Not enough information to determine the exact number of Huguenots who founded France Antarctique in 1555."
+  },
+  {
+   "id": "5726472bdd62a815002e8044",
+   "retrieved": [
+    "Packet_switching#20",
+    "Packet_switching#10",
+    "Packet_switching#15"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Internet2"
+  },
+  {
+   "id": "5ad25f29d7d075001a428f60",
+   "retrieved": [
+    "Huguenot#12",
+    "French_and_Indian_War#19",
+    "Private_school#25"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "New Paltz is 21 miles north of New York."
+  },
+  {
+   "id": "5ad25c69d7d075001a428ea6",
+   "retrieved": [
+    "Huguenot#40",
+    "Huguenot#43",
+    "Huguenot#21"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The prominent South African family that distilled brandy and were Huguenots is the Du Preez family."
+  },
+  {
+   "id": "572759dbdd62a815002e9b97",
+   "retrieved": [
+    "Private_school#25",
+    "Private_school#2",
+    "Private_school#23"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "boarding schools cover their operating costs through endowments and tuition."
+  },
+  {
+   "id": "5acfa31377cf76001a685683",
+   "retrieved": [
+    "University_of_Chicago#29",
+    "Oxygen#3",
+    "University_of_Chicago#2"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Saul Bellow"
+  },
+  {
+   "id": "57273a465951b619008f8703",
+   "retrieved": [
+    "Construction#0",
+    "Scottish_Parliament#32",
+    "Imperialism#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "Construction takes place on location for the First Minister of Scotland."
+  },
+  {
+   "id": "5ad0301577cf76001a686db8",
+   "retrieved": [
+    "Imperialism#20",
+    "Imperialism#8",
+    "Economic_inequality#39"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The three forms of environmental determinism are orientalism, tropicality, and the Environmental Kuznets Curve (EKC)."
+  },
+  {
+   "id": "571cca4add7acb1400e4c153",
+   "retrieved": [
+    "Oxygen#28",
+    "Rhine#27",
+    "Rhine#31"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.5454545454545454
+   },
+   "answer": "Around 11,600 years ago."
+  },
+  {
+   "id": "5a67aa48f038b7001ab0c402",
+   "retrieved": [
+    "Private_school#16",
+    "Private_school#18",
+    "Private_school#9"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The public education sector has been managed by the government in South Africa since the South African Schools Act of 1996."
+  },
+  {
+   "id": "5733dc95d058e614000b644d",
+   "retrieved": [
+    "French_and_Indian_War#13",
+    "French_and_Indian_War#17",
+    "Normans#5"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5714285714285714
+   },
+   "answer": "Old Briton ignored the warning and continued to trade with the British."
+  },
+  {
+   "id": "57339eb9d058e614000b5ef6",
+   "retrieved": [
+    "Warsaw#41",
+    "Victoria_(Australia)#16",
+    "Harvard_University#20"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.2222222222222222
+   },
+   "answer": "The world's first Museum of Posters has one of the largest collections of art posters in the world."
+  },
+  {
+   "id": "5705fc3a52bb89140068976a",
+   "retrieved": [
+    "Southern_California#16",
+    "Southern_California#9",
+    "Fresno,_California#27"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5714285714285714
+   },
+   "answer": "Southern California maintains a Mediterranean climate."
+  },
+  {
+   "id": "5730b255396df919000962b2",
+   "retrieved": [
+    "Imperialism#30",
+    "1973_oil_crisis#16",
+    "Immune_system#4"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 1.0
+   },
+   "answer": "Lenin"
+  },
+  {
+   "id": "5733cf61d058e614000b62e9",
+   "retrieved": [
+    "French_and_Indian_War#0",
+    "Huguenot#17",
+    "French_and_Indian_War#5"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The French and Indian War took place from 1754 to 1763."
+  },
+  {
+   "id": "572fd7b8947a6a140053cd3b",
+   "retrieved": [
+    "Scottish_Parliament#32",
+    "Scottish_Parliament#27",
+    "Computational_complexity_theory#10"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.18181818181818182
+   },
+   "answer": "On Thursday between 11:40 a.m. and 12 p.m."
+  },
+  {
+   "id": "5a25e8d5ef59cd001a623d18",
+   "retrieved": [
+    "Construction#15",
+    "Construction#16",
+    "Construction#20"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "relationship contracting"
+  },
+  {
+   "id": "5a2c3efbbfd06b001a5aea93",
+   "retrieved": [
+    "Sky_(United_Kingdom)#5",
+    "Sky_(United_Kingdom)#21",
+    "Sky_(United_Kingdom)#18"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "2007"
+  },
+  {
+   "id": "5ad408ed604f3c001a3fff12",
+   "retrieved": [
+    "Yuan_dynasty#28",
+    "Yuan_dynasty#21",
+    "Yuan_dynasty#32"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Toghun Temür"
+  },
+  {
+   "id": "572fffb404bcaa1900d76fef",
+   "retrieved": [
+    "Rhine#30",
+    "Rhine#29",
+    "Rhine#32"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.6153846153846154
+   },
+   "answer": "The last Ice Age began around 22,000 years ago."
+  },
+  {
+   "id": "5737804dc3c5551400e51f12",
+   "retrieved": [
+    "Force#21",
+    "Force#1",
+    "Force#42"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.3333333333333333
+   },
+   "answer": "gravitational forces act between masses"
+  },
+  {
+   "id": "5725d52f89a1e219009abf79",
+   "retrieved": [
+    "Packet_switching#1",
+    "Computational_complexity_theory#1",
+    "Packet_switching#0"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.3076923076923077
+   },
+   "answer": "circuit switching"
+  },
+  {
+   "id": "5a7b12a421c2de001afe9d4f",
+   "retrieved": [
+    "Fresno,_California#13",
+    "Jacksonville,_Florida#8",
+    "Warsaw#6"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The City granted the property to Billings & Meyering in 1912."
+  },
+  {
+   "id": "5ad02de677cf76001a686d21",
+   "retrieved": [
+    "Scottish_Parliament#11",
+    "Scottish_Parliament#0",
+    "Scottish_Parliament#6"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "The Scottish Parliament's mace symbolizes that a partial meeting of Parliament is taking place."
+  },
+  {
+   "id": "57266c015951b619008f7239",
+   "retrieved": [
+    "Geology#8",
+    "Geology#9",
+    "Rhine#18"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.23529411764705882
+   },
+   "answer": "It is now possible to convert old relative ages into absolute ages using isotopic dating."
+  },
+  {
+   "id": "5a0c7fb2f5590b0018dab446",
+   "retrieved": [
+    "Amazon_rainforest#10",
+    "Economic_inequality#28",
+    "Normans#7"
+   ],
+   "scores": {
+    "correct": 0.0,
+    "declined_right": 0.0
+   },
+   "answer": "Piranha did not actually do anything."
+  },
+  {
+   "id": "573007fab2c2fd140056876d",
+   "retrieved": [
+    "Rhine#36",
+    "Rhine#35",
+    "Rhine#9"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "The Rhine stopped being the Roman boundary in AD 70."
+  },
+  {
+   "id": "572908c13f37b31900477fbd",
+   "retrieved": [
+    "Immune_system#9",
+    "Immune_system#12",
+    "Immune_system#14"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 0.5,
+    "correct": 0.0,
+    "answered_right": 0.0,
+    "answer_f1": 0.0
+   },
+   "answer": "white blood cells"
+  },
+  {
+   "id": "573796edc3c5551400e51f35",
+   "retrieved": [
+    "Force#32",
+    "Force#21",
+    "Force#34"
+   ],
+   "scores": {
+    "retrieval_hit": 1.0,
+    "retrieval_rr": 1.0,
+    "correct": 1.0,
+    "answered_right": 1.0,
+    "answer_f1": 0.5
+   },
+   "answer": "The force between nucleons is the nuclear force."
+  }
+ ]
+}
